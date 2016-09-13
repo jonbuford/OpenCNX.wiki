@@ -1,4 +1,4 @@
-#Home
+#Getting Started
 Welcome to the OpenCNX wiki! Here you will find useful information about Atomotion and its Functional Modules.
 
 [Specifications](https://github.com/jonbuford/OpenCNX/wiki/Specifications)  
