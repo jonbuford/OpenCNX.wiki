@@ -1,5 +1,3 @@
-##Specifications
-
 This page provides the basic specifications and other relevant information of the Function Module to help you get started on designing your very own module. These specifications will help you to keep your design compatible with your Atomotion controller.
 
 ###1. Function Module Specs  
